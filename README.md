@@ -75,25 +75,3 @@ Evaluating unsupervised clustering (*k* = 3) revealed a **performance inversion*
 > - **K-Means** consistently outperformed **Hierarchical (Ward)** clustering because global iterative centroid updates avoid the irreversible propagation of early local merge errors.
 
 ![PCA vs UMAP Latent Spaces](assets/pca_vs_umap.png)
-
----
-
-## Quick Usage Example
-
-```python
-# Predict the CATH structural class of a new protein sequence
-sequence = "MNYNPEEQFRCTIIRGKAKNMLDNLLPAYANIIDDICPCDK..."
-pred_label, probs = predecir_categoria(
-    sequence,
-    modelo="CLSS",
-    clasificador="SVM",
-    top_k=3
-)
-
-=== Prediction (CLSS + SVM) ===
-Predicted category (cath_class): 3 (99.18%)
-
-Top probabilities:
-  - Class 3: 99.18%
-  - Class 2: 0.68%
-  - Class 1: 0.14%
